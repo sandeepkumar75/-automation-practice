@@ -15,9 +15,12 @@ import static com.utility.PropertiesUtil.*;
 
 public final class HomePage extends BrowserUtility{
 	
-	private static final By SIGN_IN_LINK_LOCATOR = By.xpath("//a[contains(text(),'Sign')]");
+//	private static final By SIGN_IN_LINK_LOCATOR = By.xpath("//a[contains(text(),'Sign')]");
+	 static String signinLocator = "//a[contains(text(),'eleValue')]"; 
+	 static String finalSignin = getLocator(signinLocator, "Sign");
+	 private static final By SIGN_IN_LINK_LOCATOR = By.xpath(finalSignin);
 	
-	public HomePage(Browser browser) {
+	 public HomePage(Browser browser) {
 		super(browser);
 //		goToWebsite("http://www.automationpractice.pl");	//Direct passing the url.
 //		goToWebsite(readProperty(QA, "URL"));				//Through Property file.

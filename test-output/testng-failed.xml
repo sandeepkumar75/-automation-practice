@@ -6,7 +6,7 @@
       <class name="loginCheck.LoginTesting3">
         <methods>
           <include name="setup"/>
-          <include name="testLogin"/>
+          <include name="loginCSVtest" invocation-numbers="0"/>
         </methods>
       </class> <!-- loginCheck.LoginTesting3 -->
     </classes>

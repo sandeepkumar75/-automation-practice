@@ -27,4 +27,14 @@ public class LoginTesting3 {
 		
 	}
 	
+
+	@Test(description = "Verifies with the valid user", groups = {"e2e", "sanity"},
+			dataProviderClass = com.ui.dataProviders.LoginDataProvider.class, dataProvider = "LoginTestCSVDataProvider")
+	public  void loginCSVtest(User user) {
+ 
+//		assertEquals(homePage.goToLoginPage().doLoginWith("fesetad411@chaineor.com", "Password").getUserName(), "Sandeep Kumar");
+		assertEquals(homePage.goToLoginPage().doLoginWith(user.getEmailAddress(), user.getPassword()).getUserName(), "Sandeep Kumar");	
+		
+	}
+	
 }

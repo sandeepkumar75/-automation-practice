@@ -68,4 +68,11 @@ public class BrowserUtility {
 		WebElement element = driver.findElement(locator);
 		return element.getText();
 	}
+	
+	public static String getLocator(String LocatorText, String val) {
+		String result = null;
+		result = LocatorText.replace("eleValue", val);
+		
+		return result;
+	}
 }
